@@ -1,0 +1,5 @@
+{"device_id": "ESP32-01", "temp_c": 14.52, "vib_count": 0, "window_ms": 200, "ts_utc": "2026-12-11T07:46:22.416+00:00", "quality": "GOOD"}
+{"device_id": "ESP32-01", "temp_c": 14.52, "vib_count": 0, "window_ms": 200, "ts_utc": "2026-12-11T07:46:22.613+00:00", "quality": "GOOD"}
+{"device_id": "ESP32-01", "temp_c": 14.5, "vib_count": 0, "window_ms": 200, "ts_utc": "2026-12-11T07:46:22.814+00:00", "quality": "GOOD"}
+{"device_id": "ESP32-01", "temp_c": 14.49, "vib_count": 0, "window_ms": 200, "ts_utc": "2026-12-11T07:46:23.014+00:00", "quality": "GOOD"}
+{"device_id": "ESP32-01", "temp_c": 14.52, "vib_count": 0, "window_ms": 200, "ts_utc": "2026-12-11T07:46:23.214+00:00", "quality": "GOOD"}

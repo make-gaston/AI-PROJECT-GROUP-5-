@@ -1,0 +1,2 @@
+{"device_id": "ESP32-01", "temp_c": 13.6, "vib_count": 50, "window_ms": 200, "ts_utc": "2026-12-11T07:13:29.652+00:00", "quality": "GOOD"}
+{"device_id": "ESP32-01", "temp_c": 11.81, "vib_count": 90, "window_ms": 200, "ts_utc": "2026-12-11T07:13:30.255+00:00", "quality": "GOOD"}

@@ -1,0 +1,5 @@
+{"device_id": "ESP32_NODE_01", "temp_c": 13.13, "vib_count": 0, "window_ms": 200, "ts_utc": "2026-12-11T08:36:21.497+00:00"}
+{"device_id": "ESP32_NODE_01", "temp_c": 15.22, "vib_count": 0, "window_ms": 200, "ts_utc": "2026-12-11T08:36:21.697+00:00"}
+{"device_id": "ESP32_NODE_01", "temp_c": 16.81, "vib_count": 0, "window_ms": 200, "ts_utc": "2026-12-11T08:36:21.897+00:00"}
+{"device_id": "ESP32_NODE_01", "temp_c": 13.18, "vib_count": 0, "window_ms": 200, "ts_utc": "2026-12-11T08:36:22.098+00:00"}
+{"device_id": "ESP32_NODE_01", "temp_c": 11.09, "vib_count": 0, "window_ms": 200, "ts_utc": "2026-12-11T08:36:22.297+00:00"}

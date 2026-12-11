@@ -1,0 +1,221 @@
+{
+  "version": "motor-condition-v3",
+  "created_utc": "2026-12-11T07:29:15.946709+00:00",
+  "features": [
+    "temp_mean_c",
+    "temp_slope_c_per_s",
+    "vib_count"
+  ],
+  "engineered_features_need_session_history": false,
+  "metrics": {
+    "model": "RF 300 trees, full depth",
+    "features": "original (3)",
+    "precision_disturbed": 1.0,
+    "recall_disturbed": 1.0,
+    "f1_disturbed": 1.0,
+    "accuracy": 1.0,
+    "test_sessions": 15,
+    "test_windows": 257
+  },
+  "confusion_matrix_labels": [
+    "STABLE",
+    "DISTURBED"
+  ],
+  "confusion_matrix": [
+    [
+      81,
+      0
+    ],
+    [
+      0,
+      176
+    ]
+  ],
+  "sanitization_log": [
+    {
+      "step": "drop duplicate rows",
+      "rows_before": 1332,
+      "rows_after": 1332,
+      "removed": 0,
+      "detail": ""
+    },
+    {
+      "step": "drop missing / unknown labels",
+      "rows_before": 1332,
+      "rows_after": 1332,
+      "removed": 0,
+      "detail": ""
+    },
+    {
+      "step": "drop rows without session_id",
+      "rows_before": 1332,
+      "rows_after": 1332,
+      "removed": 0,
+      "detail": ""
+    },
+    {
+      "step": "temp_mean_c: numeric + range [-40, 150]",
+      "rows_before": 1332,
+      "rows_after": 1332,
+      "removed": 0,
+      "detail": "0 NaN (imputed later)"
+    },
+    {
+      "step": "temp_slope_c_per_s: numeric + range [-5, 5]",
+      "rows_before": 1332,
+      "rows_after": 1332,
+      "removed": 0,
+      "detail": "0 NaN (imputed later)"
+    },
+    {
+      "step": "vib_count: numeric + range [0, 100000]",
+      "rows_before": 1332,
+      "rows_after": 1332,
+      "removed": 0,
+      "detail": "0 NaN (imputed later)"
+    },
+    {
+      "step": "drop sessions with mixed labels",
+      "rows_before": 1332,
+      "rows_after": 1332,
+      "removed": 0,
+      "detail": "0 sessions"
+    }
+  ],
+  "trials": [
+    {
+      "model": "RF 300 trees, full depth",
+      "features": "original (3)",
+      "cv_f1_mean": 0.9861258683368066,
+      "cv_f1_std": 0.007002384082988781,
+      "val_precision": 1.0,
+      "val_recall": 1.0,
+      "val_f1": 1.0,
+      "selection_score": 0.9889006946694453,
+      "fit_time_s": 0.8737077000000113
+    },
+    {
+      "model": "RF 300 trees, depth 8, leaf 3",
+      "features": "original (3)",
+      "cv_f1_mean": 0.9832543281437567,
+      "cv_f1_std": 0.007581187911282211,
+      "val_precision": 1.0,
+      "val_recall": 0.9852941176470589,
+      "val_f1": 0.9925925925925926,
+      "selection_score": 0.9851219810335239,
+      "fit_time_s": 0.7488230000000158
+    },
+    {
+      "model": "LogReg C=1",
+      "features": "original (3)",
+      "cv_f1_mean": 0.8688315175742853,
+      "cv_f1_std": 0.14844781701907941,
+      "val_precision": 1.0,
+      "val_recall": 0.9852941176470589,
+      "val_f1": 0.9925925925925926,
+      "selection_score": 0.8935837325779469,
+      "fit_time_s": 0.013299000000017713
+    },
+    {
+      "model": "LogReg C=10",
+      "features": "original (3)",
+      "cv_f1_mean": 0.8688315175742853,
+      "cv_f1_std": 0.14844781701907941,
+      "val_precision": 1.0,
+      "val_recall": 0.9852941176470589,
+      "val_f1": 0.9925925925925926,
+      "selection_score": 0.8935837325779469,
+      "fit_time_s": 0.01624179999998887
+    },
+    {
+      "model": "LogReg C=0.1",
+      "features": "original (3)",
+      "cv_f1_mean": 0.8670669654655366,
+      "cv_f1_std": 0.14770025719232216,
+      "val_precision": 1.0,
+      "val_recall": 0.9852941176470589,
+      "val_f1": 0.9925925925925926,
+      "selection_score": 0.8921720908909478,
+      "fit_time_s": 0.012806500000010601
+    }
+  ],
+  "training_sessions": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    26,
+    28,
+    30,
+    31,
+    33,
+    37,
+    38,
+    46,
+    47,
+    48,
+    49,
+    53,
+    57,
+    58,
+    60,
+    62,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    72,
+    73
+  ],
+  "validation_sessions": [
+    3,
+    5,
+    12,
+    13,
+    25,
+    32,
+    36,
+    39,
+    40,
+    42,
+    45,
+    52,
+    55,
+    59,
+    63
+  ],
+  "test_sessions": [
+    8,
+    23,
+    27,
+    29,
+    34,
+    35,
+    41,
+    43,
+    44,
+    50,
+    51,
+    54,
+    56,
+    61,
+    71
+  ]
+}
